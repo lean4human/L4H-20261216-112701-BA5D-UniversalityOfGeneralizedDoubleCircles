@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae",
-      "source": {
-        "revision": "fd14dff00bdfcb7c010abc90b948352951e74222",
-        "path": "README.md",
-        "sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
-        "authors": [
-          "Hong Duc Bui"
-        ],
-        "locator": "Problem 38, Partial and Related Results, Bui Theorem 7.2",
-        "prior_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles."
-      },
       "reading": {
         "en": {
           "statement": "Suppose two planar sets in general position have equal sizes and equal hull sizes, and the first has generalized double-circle order type. Every prescribed cyclic bijection of hull vertices extends to a compatible triangulation.",
@@ -35,7 +23,43 @@
           "title": "广义双圆点集的普适性",
           "value": "凸包上的匹配可以先给定，内部点仍可自由配对。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A chain of length zero consists only of the side. The theorem permits zero counts. Adjacency is unoriented, as in Bui equation 1.",
+        "correspondence": {
+          "conclusion": "A new permutation agrees with the given one on all boundary indices and induces common faces.",
+          "correspondence": "Strict convexity of each cap is encoded by the opposite determinant sign to the hull traversal. Its edges are tested against every full mesh. These conditions express the shallow chain order type without a metric tolerance. The prescribed hull map is represented by any permutation extending it, always possible since the complements have equal size.",
+          "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+          "hypotheses": "Each set has at least three distinct points and no collinear triple. Triangulations cover the convex hull, use all input points and have no extra vertices. Compatibility means a vertex bijection matching triangular faces in both directions. Replace each counterclockwise hull side by a possibly empty chain of interior vertices, using each once. The chain including both endpoints turns strictly clockwise on every ordered triple. Its successive edges are unavoidable in every triangulation. A cyclic map preserves hull adjacency both ways.",
+          "reviewer": "site-review-RbIaOyW_SJoucd8opaWABSdUQiZFc5_Qz-Hmo_fNynI",
+          "scope": "The first set can be chosen by exchanging the inputs. Only the hull action of the initial permutation survives.",
+          "source_statement": "Suppose two planar sets in general position have equal sizes and equal hull sizes, and the first has generalized double-circle order type. Every prescribed cyclic bijection of hull vertices extends to a compatible triangulation."
+        },
+        "dependencies": "Mathlib convex hull and finite cardinality. Bui Definition 3.2 uses an unavoidable spanning cycle to specify the chains. The theorem supplies the generality of the chain lengths.",
+        "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+        "evidence": {
+          "audit_sha256": "795908f738971b91619583ff006278492915d176cb54673c717f037428e5c3d3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "13c3313de71646c49369e459047cf51eb9f07504c59afd4fe2369b0a391e7525"
+        },
+        "nonvacuity": "A triangle with no inserted vertices along any side satisfies the conditions. A double circle has one interior label per side.",
+        "preparer": "site-publication-fd14dff00bdfcb7c010abc90b948352951e74222",
+        "reviewer": "site-review-RbIaOyW_SJoucd8opaWABSdUQiZFc5_Qz-Hmo_fNynI",
+        "source_sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
+        "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae"
+      },
+      "source": {
+        "authors": [
+          "Hong Duc Bui"
+        ],
+        "locator": "Problem 38, Partial and Related Results, Bui Theorem 7.2",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+        "revision": "fd14dff00bdfcb7c010abc90b948352951e74222",
+        "sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b"
+      },
+      "state": "ready",
+      "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae"
     }
   }
 }

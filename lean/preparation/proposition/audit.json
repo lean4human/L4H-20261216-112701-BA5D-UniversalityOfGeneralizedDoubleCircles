@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A chain of length zero leaves the original hull side intact.",
+      "clause": "shape",
+      "conclusion": "Definition 3.2 requires its edges in every triangulation and Theorem 7.2 explicitly permits zero chain lengths. Only the hull values must be retained.",
+      "definitions": "Every interior point belongs to exactly one chain on a supporting side.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every prescribed cyclic hull map must admit an extension to the interior.",
+      "scope_and_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A chain of length zero leaves the original hull side intact.",
+      "clause": "chain",
+      "conclusion": "Definition 3.2 requires its edges in every triangulation and Theorem 7.2 explicitly permits zero chain lengths. Only the hull values must be retained.",
+      "definitions": "Strict clockwise orientation of each ordered triple enforces convexity inward.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every prescribed cyclic hull map must admit an extension to the interior.",
+      "scope_and_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A chain of length zero leaves the original hull side intact.",
+      "clause": "cycle",
+      "conclusion": "Definition 3.2 requires its edges in every triangulation and Theorem 7.2 explicitly permits zero chain lengths. Only the hull values must be retained.",
+      "definitions": "Adjacency preservation in both directions allows reflections as in equation one.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every prescribed cyclic hull map must admit an extension to the interior.",
+      "scope_and_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A chain of length zero leaves the original hull side intact.",
+      "clause": "extend",
+      "conclusion": "Definition 3.2 requires its edges in every triangulation and Theorem 7.2 explicitly permits zero chain lengths. Only the hull values must be retained.",
+      "definitions": "The extension agrees only on the hull so the interior can be freely rematched.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "Every prescribed cyclic hull map must admit an extension to the interior.",
+      "scope_and_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "13c3313de71646c49369e459047cf51eb9f07504c59afd4fe2369b0a391e7525",
+  "repository": "lean4human/L4H-20261216-112701-BA5D-UniversalityOfGeneralizedDoubleCircles",
+  "reviewer_operation": "site-review-RbIaOyW_SJoucd8opaWABSdUQiZFc5_Qz-Hmo_fNynI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Equation one of Bui uses adjacency in both directions, including reversed order. The ordered triple sign is clockwise along the inward chain from a counterclockwise side. Definition 3.2 requires its edges in every triangulation and Theorem 7.2 explicitly permits zero chain lengths. Only the hull values must be retained.",
+  "source_digest": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
+  "target_id": "proposition"
+}
