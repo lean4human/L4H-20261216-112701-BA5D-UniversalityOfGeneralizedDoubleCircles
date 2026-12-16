@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA5D-UniversalityOfGeneralizedDoubleCircles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae",
+      "source": {
+        "revision": "fd14dff00bdfcb7c010abc90b948352951e74222",
+        "path": "README.md",
+        "sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
+        "authors": [
+          "Hong Duc Bui"
+        ],
+        "locator": "Problem 38, Partial and Related Results, Bui Theorem 7.2",
+        "prior_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose two planar sets in general position have equal sizes and equal hull sizes, and the first has generalized double-circle order type. Every prescribed cyclic bijection of hull vertices extends to a compatible triangulation.",
+          "title": "Universality of generalized double circles",
+          "value": "The boundary can be matched in advance even though all remaining vertices are still free."
+        },
+        "zh": {
+          "statement": "设两组平面一般位置点的总数和凸包顶点数分别相同，第一组具有广义双圆序型。给定任意保持凸包循环邻接的顶点双射，都能将它延拓为兼容三角剖分的顶点对应。",
+          "title": "广义双圆点集的普适性",
+          "value": "凸包上的匹配可以先给定，内部点仍可自由配对。"
+        }
+      }
+    }
+  }
 }
