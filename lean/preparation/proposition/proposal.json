@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "generalized double-circle order type",
+      "id": "shape",
+      "lean_fragment": "ctChains p →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "inward-bowing convex chain",
+      "id": "chain",
+      "lean_fragment": "ctDet (p (a i j r)) (p (a i j s)) (p (a i j t)) < 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cyclic-order-preserving bijection",
+      "id": "cycle",
+      "lean_fragment": "(∀ i j, ctAdjacent p i j ↔ ctAdjacent q (g i) (g j)) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with a prescribed\ncyclic-order-preserving bijection on the convex hulls",
+      "id": "extend",
+      "lean_fragment": "∃ f : Fin n ≃ Fin n, (∀ i ∈ ctBoundary p, f i = g i) ∧\n        ctCompatible p (q ∘ f)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-fd14dff00bdfcb7c010abc90b948352951e74222",
+  "reading": {
+    "en": {
+      "contribution": "The boundary can be matched in advance even though all remaining vertices are still free.",
+      "credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+      "motivation": "The unavoidable chains constrain a mesh enough to allow a construction for an arbitrary partner.",
+      "statement": "Suppose two planar sets in general position have equal sizes and equal hull sizes, and the first has generalized double-circle order type. Every prescribed cyclic bijection of hull vertices extends to a compatible triangulation.",
+      "title": "Universality of generalized double circles"
+    },
+    "zh": {
+      "contribution": "凸包上的匹配可以先给定，内部点仍可自由配对。",
+      "credit": "开放问题项目引述 Hong Duc Bui 对广义双圆情形的证明。",
+      "motivation": "每个剖分都包含这些链，这一约束有助于为任意另一组点构造对应。",
+      "statement": "设两组平面一般位置点的总数和凸包顶点数分别相同，第一组具有广义双圆序型。给定任意保持凸包循环邻接的顶点双射，都能将它延拓为兼容三角剖分的顶点对应。",
+      "title": "广义双圆点集的普适性"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-112701-BA5D-UniversalityOfGeneralizedDoubleCircles",
+  "review_scope": {
+    "boundary_cases": "A chain of length zero consists only of the side. The theorem permits zero counts. Adjacency is unoriented, as in Bui equation 1.",
+    "correspondence": {
+      "conclusion": "A new permutation agrees with the given one on all boundary indices and induces common faces.",
+      "correspondence": "Strict convexity of each cap is encoded by the opposite determinant sign to the hull traversal. Its edges are tested against every full mesh. These conditions express the shallow chain order type without a metric tolerance. The prescribed hull map is represented by any permutation extending it, always possible since the complements have equal size.",
+      "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+      "hypotheses": "Each set has at least three distinct points and no collinear triple. Triangulations cover the convex hull, use all input points and have no extra vertices. Compatibility means a vertex bijection matching triangular faces in both directions. Replace each counterclockwise hull side by a possibly empty chain of interior vertices, using each once. The chain including both endpoints turns strictly clockwise on every ordered triple. Its successive edges are unavoidable in every triangulation. A cyclic map preserves hull adjacency both ways.",
+      "reviewer": "site-review-RbIaOyW_SJoucd8opaWABSdUQiZFc5_Qz-Hmo_fNynI",
+      "scope": "The first set can be chosen by exchanging the inputs. Only the hull action of the initial permutation survives.",
+      "source_statement": "Suppose two planar sets in general position have equal sizes and equal hull sizes, and the first has generalized double-circle order type. Every prescribed cyclic bijection of hull vertices extends to a compatible triangulation."
+    },
+    "dependencies": "Mathlib convex hull and finite cardinality. Bui Definition 3.2 uses an unavoidable spanning cycle to specify the chains. The theorem supplies the generality of the chain lengths.",
+    "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+    "nonvacuity": "A triangle with no inserted vertices along any side satisfies the conditions. A double circle has one interior label per side.",
+    "preparer": "site-publication-fd14dff00bdfcb7c010abc90b948352951e74222",
+    "reviewer": "site-review-RbIaOyW_SJoucd8opaWABSdUQiZFc5_Qz-Hmo_fNynI",
+    "source_sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
+    "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hong Duc Bui"
+    ],
+    "locator": "Problem 38, Partial and Related Results, Bui Theorem 7.2",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project cites Hong Duc Bui for the extension to generalized double circles.",
+    "revision": "fd14dff00bdfcb7c010abc90b948352951e74222",
+    "sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b"
+  },
+  "source_digest": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b",
+  "sources": {
+    "README.md": {
+      "sha256": "e0d153698446d0d84e1994fd5617cc60308aa64bbdf2f0a27c4d3e87cfb5686b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.Data.Set.Card\n\nabbrev CTPoint := ℝ × ℝ\n\ndef ctDet (a b c : CTPoint) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef ctArea {I : Type} (p : I → CTPoint) (S : Set I) : Set CTPoint :=\n  convexHull ℝ (p '' S)\n\ndef ctMesh {I : Type} (p : I → CTPoint) (R : Set CTPoint) (T : Set (Set I)) : Prop :=\n  Function.Injective p ∧\n  (∀ S ∈ T, ∃ a b c, S = {a,b,c} ∧ ctDet (p a) (p b) (p c) ≠ 0) ∧\n  (∀ i, ∃ S ∈ T, i ∈ S) ∧\n  (∀ x, x ∈ R ↔ ∃ S ∈ T, x ∈ ctArea p S) ∧\n  ∀ S ∈ T, ∀ U ∈ T, ctArea p S ∩ ctArea p U = ctArea p (S ∩ U)\n\ndef ctGeneral {I : Type} (p : I → CTPoint) : Prop :=\n  Function.Injective p ∧\n  ∀ i j k, i ≠ j → j ≠ k → k ≠ i → ctDet (p i) (p j) (p k) ≠ 0\n\ndef ctBoundary {I : Type} (p : I → CTPoint) : Set I :=\n  {i | ∃ u v : ℝ, (u ≠ 0 ∨ v ≠ 0) ∧\n    ∀ j, u * (p j).1 + v * (p j).2 ≤ u * (p i).1 + v * (p i).2}\n\ndef ctCompatible {I : Type} (p q : I → CTPoint) : Prop :=\n  ∃ T, ctMesh p (convexHull ℝ (Set.range p)) T ∧\n    ctMesh q (convexHull ℝ (Set.range q)) T\n\ndef ctSide {n : ℕ} (p : Fin n → CTPoint) (i j : Fin n) : Prop :=\n  i ≠ j ∧ ∀ k, k ≠ i → k ≠ j → 0 < ctDet (p i) (p j) (p k)\n\ndef ctAdjacent {n : ℕ} (p : Fin n → CTPoint) (i j : Fin n) : Prop :=\n  ctSide p i j ∨ ctSide p j i\n\ndef ctChains {n : ℕ} (p : Fin n → CTPoint) : Prop :=\n  ∃ (m : Fin n → Fin n → ℕ) (a : Fin n → Fin n → ℕ → Fin n),\n    (∀ i j, ctSide p i j →\n      a i j 0 = i ∧ a i j (m i j + 1) = j ∧\n      (∀ r, 0 < r → r ≤ m i j → a i j r ∉ ctBoundary p) ∧\n      (∀ r s t, r < s → s < t → t ≤ m i j + 1 →\n        ctDet (p (a i j r)) (p (a i j s)) (p (a i j t)) < 0) ∧\n      (∀ r, r ≤ m i j → ∀ T, ctMesh p (convexHull ℝ (Set.range p)) T →\n        ∃ S ∈ T, a i j r ∈ S ∧ a i j (r + 1) ∈ S)) ∧\n    (∀ k, k ∉ ctBoundary p → ∃! d : Fin n × Fin n,\n      ctSide p d.1 d.2 ∧ ∃ r, 0 < r ∧ r ≤ m d.1 d.2 ∧ a d.1 d.2 r = k)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (p q : Fin n → CTPoint), 3 ≤ n →\n    ctGeneral p → ctGeneral q →\n    (ctBoundary p).ncard = (ctBoundary q).ncard →\n    ctChains p →\n    ∀ g : Fin n ≃ Fin n,\n      (∀ i, i ∈ ctBoundary p ↔ g i ∈ ctBoundary q) →\n      (∀ i j, ctAdjacent p i j ↔ ctAdjacent q (g i) (g j)) →\n      ∃ f : Fin n ≃ Fin n, (∀ i ∈ ctBoundary p, f i = g i) ∧\n        ctCompatible p (q ∘ f)",
+    "state": "preparing",
+    "target_digest": "f03ae123fc4e2c7ef7d550c8bf856dfa9d2d87a6dabfb0fa7b0178e95b2b12ae"
+  },
+  "target_id": "proposition"
+}
